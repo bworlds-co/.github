@@ -6,8 +6,8 @@ Audits and maintenance for AI-built apps. We help builders own their apps and ke
 
 | Project | What it does |
 |---|---|
-| [**Clodable**](https://github.com/bworlds-co/clodable) | The AI app builder you own. A Lovable-style interface on top of Claude Code, on your own computer. Free and MIT. |
 | [**LaunchKit**](https://github.com/vulk-corp/launchkit) | Error capture and monitoring for AI-built apps, on npm as [`@bworlds/launchkit`](https://www.npmjs.com/package/@bworlds/launchkit). MIT. |
+| [**Clodable**](https://github.com/bworlds-co/clodable) | A side project: the AI app builder you own. A Lovable-style interface on top of Claude Code, on your own computer. Free and MIT. |
 
 ### Links
 
